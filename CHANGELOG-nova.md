@@ -1,5 +1,7 @@
 # Nova 变更记录
 
+- 2026-12-06：新增 M2391 Android B 槽保数据恢复记录。确认 `/data/fonts` 缺少 fscrypt policy；验证 TWRP `checkpoint=disable:0` 会丢弃本次挂载写入，`checkpoint=enable` 下 rename 可跨重启保留；恢复原厂 `recovery_b` 后 Android B 正常完成启动，Launcher、设置和 30 秒稳定性验收通过。未格式化或擦除 `userdata`、`metadata`，未恢复旧密钥；原始日志、镜像和用户数据不发布。
+
 - 2026-10-29：用户要求当前会话与 Sol、Astra 分开。新建独立目录、AGENTS.md、迁移脚本和本记录；均为新文件，无旧文件备份。生产源码复制、路径迁移与隔离审计正在进行；未构建、未操作设备。
 - 2026-10-29：完成三份生产源码的独立 APFS 副本，排除 `out-sol`，保留历史未提交状态。复制清单、源变化检查、inode 检查见 `copy-manifest-nova.json`；源目录未写入。
 - 2026-10-29：重定向 270 个符号链接、完成 8,308 次文件文本路径改写；迁移前逐文件备份在 `snapshot-nova/before-path-migration-nova/`。将 33 处继承缓存移入 `snapshot-nova/inherited-caches-nova/`。未更改板级功能开关。

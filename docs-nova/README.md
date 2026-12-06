@@ -10,6 +10,7 @@
 - [BINARIES.md](BINARIES.md) — 厂商 Binaries 完全排除与本地提取。
 - [PORTABILITY-NOTES.md](PORTABILITY-NOTES.md) — 继承的本地路径与可移植性。
 - [TEST-EVIDENCE.md](TEST-EVIDENCE.md) — 本轮策略/准备/字节校验证据摘要。
+- [recovery/README.md](recovery/README.md) — M2391 Android B 槽保数据恢复案例、Evidence → Finding → Path 与运行验收。
 - [LOCAL-ONLY-EVIDENCE.md](LOCAL-ONLY-EVIDENCE.md) — 未分发的本地证据。
 - [AGENTS-source-nova.md](AGENTS-source-nova.md) — 项目根 `AGENTS.md` 的脱敏归档
   （原始文件只读；保留 Nova 工作区规则与模型/设备约束）。
